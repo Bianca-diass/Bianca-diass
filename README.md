@@ -1,4 +1,4 @@
-# Olá! Eu sou Bianca Dias Gonzaga 👩‍💻
+# Olá! Eu sou Bianca Dias Gonzaga
 
 Sou formada em **Engenharia de Software**, com foco em Desenvolvimento Web e Front-End. Tenho interesse em tecnologia, programação e criação de soluções digitais, buscando aprimorar constantemente meus conhecimentos e desenvolver novas habilidades.
 
