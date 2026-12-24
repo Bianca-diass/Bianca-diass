@@ -1,19 +1,24 @@
-# Olá, eu sou a Bianca Dias Gonzaga
+# Olá! Eu sou Bianca Dias Gonzaga 👩‍💻
 
-Estudante de tecnologia com foco em desenvolvimento web e aprimoramento contínuo em programação.
+Sou formada em **Engenharia de Software**, com foco em Desenvolvimento Web e Front-End. Tenho interesse em tecnologia, programação e criação de soluções digitais, buscando aprimorar constantemente meus conhecimentos e desenvolver novas habilidades.
 
-📍 Dourados - MS
+📍 **Dourados – MS**
 
-🛠️ Tecnologias
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white)
+### 🛠️ Tecnologias e conhecimentos
+- JavaScript
+- HTML5 e CSS3
+- Java
+- Lógica de Programação
+- Git e GitHub
+- Desenvolvimento Web
 
-🚀 Projetos
-- [Sistema de Apoio Jurídico (TCC)](https://github.com/Bianca-diass/SistemadeApoioJuridico-TCC-2026)
+### 🚀 Projetos
+- [Sistema de Apoio Jurídico Digital (TCC)](https://github.com/Bianca-diass/SistemadeApoioJuridico-TCC-2026)
 - [Aplicativo de Abastecimento](https://github.com/Bianca-diass/AplicativoDeAbastecimento)
 
-📫 Contato
-- [LinkedIn](https://www.linkedin.com/in/bianca-dias-gonzaga-27575b3b6/?isSelfProfile=true)
-- biancadiasgonzaga01@gmail.com
+### 🎯 Objetivos
+Continuar evoluindo na área de tecnologia, ampliar meus conhecimentos em desenvolvimento de software e participar de projetos que proporcionem aprendizado e crescimento profissional.
+
+### 📫 Contato
+- [LinkedIn](https://www.linkedin.com/in/bianca-dias-gonzaga-27575b3b6/)
+- **E-mail:** biancadiasgonzaga01@gmail.com
