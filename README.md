@@ -1,4 +1,4 @@
-# Olá, eu sou a Bianca 
+# Olá, eu sou a Bianca Dias Gonzaga
 
 Estudante de tecnologia com foco em desenvolvimento web e aprimoramento contínuo em programação.
 
