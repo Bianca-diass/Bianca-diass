@@ -13,6 +13,7 @@ Sou formada em **Engenharia de Software**, com foco em Desenvolvimento Web e Fro
 - Desenvolvimento Web
 
 ### 🚀 Projetos
+- [Interestelar Site](https://github.com/Bianca-diass/interestelar-site)
 - [Sistema de Apoio Jurídico Digital (TCC)](https://github.com/Bianca-diass/SistemadeApoioJuridico-TCC-2026)
 - [Aplicativo de Abastecimento](https://github.com/Bianca-diass/AplicativoDeAbastecimento)
 
