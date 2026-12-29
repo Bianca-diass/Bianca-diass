@@ -51,35 +51,56 @@ Estou sempre buscando aprender novas ferramentas, aprimorar minhas habilidades e
 </div>
 
 ---
-## 🚀 PROJETOS
+## **🚀 PROJETOS**
 
-### ⚖️ Sistema de Apoio Jurídico Digital
+### **⚖️ Sistema de Apoio Jurídico Digital**
+
 Aplicação web para gerenciamento de clientes, processos jurídicos, documentos e compromissos.
 
 **Tecnologias:** HTML, CSS, JavaScript, React e Node.js.
 
-🔗 [Visualizar projeto](https://github.com/Bianca-diass/SistemadeApoioJuridico-TCC-2026)
+🔗 [Visualizar projeto](https://github.com/Bianca-diass/SistemadeApoioJuridico-TCC-2026?utm_source=chatgpt.com)
 
----
+### **🌌 Projeto Interestelar**
 
-### 🌌 Projeto Interestelar
 Projeto web com foco na criação de interfaces e desenvolvimento Front-End.
 
 **Tecnologias:** HTML, CSS e JavaScript.
 
-🔗 [Visualizar projeto](https://github.com/Bianca-diass/interestelar-site)
+🔗 [Visualizar projeto](https://github.com/Bianca-diass/interestelar-site?utm_source=chatgpt.com)
 
----
+### **📝 Lista de Tarefas**
 
-### 📝 Lista de Tarefas
 Aplicação para organização de tarefas, com funcionalidades desenvolvidas em JavaScript.
 
 **Tecnologias:** HTML, CSS e JavaScript.
 
-🔗 [Visualizar projeto](https://github.com/Bianca-diass/ListadeTarefas-JS)
+🔗 [Visualizar projeto](https://github.com/Bianca-diass/ListadeTarefas-JS?utm_source=chatgpt.com)
 
+### **💪 Prime Fitness**
+
+Site fictício de uma academia, desenvolvido com foco na criação de interfaces e apresentação de serviços fitness.
+
+**Tecnologias:** HTML, CSS e JavaScript.
+
+🔗 [Visualizar projeto](https://github.com/Bianca-diass/SiteFicticio-Prime-Fitness?utm_source=chatgpt.com)
+
+### **💅 Jade Nails Designer**
+
+Site desenvolvido para apresentação de serviços de nail designer, com foco em layout, identidade visual e experiência do usuário.
+
+**Tecnologias:** HTML, CSS e JavaScript.
+
+🔗 [Visualizar projeto](https://github.com/Bianca-diass/JadeNailsDesigner-site?utm_source=chatgpt.com)
+
+### **💰 Controle de Gastos do Cartão**
+
+Aplicação para organização e acompanhamento de gastos realizados no cartão.
+
+**Tecnologias:** HTML, CSS e JavaScript.
+
+🔗 [Visualizar projeto](https://github.com/Bianca-diass/gastos_do_cartao?utm_source=chatgpt.com)
 ---
-
 ## 🎯 OBJETIVOS PROFISSIONAIS
 
 - Aprimorar habilidades em HTML, CSS, JavaScript e React.
@@ -91,7 +112,6 @@ Aplicação para organização de tarefas, com funcionalidades desenvolvidas em 
 **Objetivo de carreira:** Desenvolvedora Front-End Júnior.
 
 ---
-
 
 ## 📊 ESTATÍSTICAS DO GITHUB
 
