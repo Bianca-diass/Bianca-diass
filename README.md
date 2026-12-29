@@ -35,8 +35,9 @@ interesses:
   - Desenvolvimento de aplicações
   - Aprendizado contínuo
 ```
+### 👩‍💻 Sobre mim
 
-Sou formada em **Engenharia de Software** e tenho interesse no desenvolvimento de aplicações web, com foco em Front-End. Busco aplicar meus conhecimentos na criação de interfaces modernas, funcionais e responsivas, além de explorar novas tecnologias e aprimorar minhas habilidades na área de desenvolvimento.
+Sou formada em **Engenharia de Software**, com foco em **Desenvolvimento Front-End**. Tenho interesse na criação de aplicações web, desenvolvimento de interfaces modernas e responsivas e na construção de soluções digitais. Busco aprimorar continuamente meus conhecimentos, explorar novas tecnologias e evoluir profissionalmente na área de desenvolvimento.
 ---
 
 ## 🩷 TECNOLOGIAS
