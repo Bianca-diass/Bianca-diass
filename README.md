@@ -148,10 +148,6 @@ Aplicação web para organização e acompanhamento de gastos realizados no cart
 
 <div align="center">
 
-### 💗 Vamos conversar?
-
-Estou aberta a oportunidades profissionais, novos projetos e conexões na área de tecnologia!
-
 <br/><br/>
 
 <a href="mailto:biancadiasgonzaga01@gmail.com">
@@ -173,11 +169,5 @@ Estou aberta a oportunidades profissionais, novos projetos e conexões na área 
 Desenvolvedora Front-End Júnior
 
 📍 Dourados – MS
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B456F,100:E8A3B8&height=100&section=footer" width="100%"/>
 
 </div>
