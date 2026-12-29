@@ -82,23 +82,17 @@ Estou sempre buscando aprender novas ferramentas, aprimorar minhas habilidades e
 
 ---
 
-## 🎯 OBJETIVOS
+## 🎯 OBJETIVOS PROFISSIONAIS
 
-```bash
-$ initializing career...
+🚀 **Foco:** Desenvolvimento Front-End
 
-┌── SYSTEM GOALS
-│
-├── Aprimorar conhecimentos em Front-End
-├── Desenvolver projetos Web
-├── Aprender novas tecnologias
-├── Explorar Inteligência Artificial
-│
-└── $ career
-    └── Desenvolvedora Front-End Júnior
-```
+- Aprimorar habilidades em HTML, CSS, JavaScript e React.
+- Criar interfaces modernas, funcionais e responsivas.
+- Desenvolver aplicações e projetos para a Web.
+- Explorar novas tecnologias e Inteligência Artificial Generativa.
+- Evoluir continuamente na área de tecnologia.
 
----
+**Objetivo de carreira:** Desenvolvedora Front-End Júnior.
 
 ## 📊 GITHUB STATUS
 
