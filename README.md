@@ -145,6 +145,9 @@ Aplicação web para registrar e organizar despesas do cartão de crédito por m
 
 ---
 
+```html
+---
+
 ## 📬 CONTATO
 
 <div align="center">
@@ -156,20 +159,20 @@ Estou aberta a oportunidades profissionais, novos projetos e conexões na área 
 <br/>
 
 <a href="mailto:biancadiasgonzaga01@gmail.com">
-  <img src="https://img.shields.io/badge/✉%20EMAIL-C77D9B?style=for-the-badge&logo=gmail&logoColor=white" height="42" />
+  <img src="https://img.shields.io/badge/EMAIL-C77D9B?style=for-the-badge&logo=gmail&logoColor=white" height="55"/>
 </a>
-
+&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/bianca-dias-gonzaga-27575b3b6/">
-  <img src="https://img.shields.io/badge/LINKEDIN-9B638E?style=for-the-badge&logo=linkedin&logoColor=white" height="42" />
+  <img src="https://img.shields.io/badge/LINKEDIN-9B638E?style=for-the-badge&logo=linkedin&logoColor=white" height="55"/>
 </a>
-
+&nbsp;&nbsp;
 <a href="https://github.com/Bianca-diass">
-  <img src="https://img.shields.io/badge/GITHUB-6B456F?style=for-the-badge&logo=github&logoColor=white" height="42" />
+  <img src="https://img.shields.io/badge/GITHUB-6B456F?style=for-the-badge&logo=github&logoColor=white" height="55"/>
 </a>
 
 <br/><br/>
 
-**Desenvolvedora Front-End Júnior | Engenharia de Software**
+**Bianca Dias Gonzaga | Desenvolvedora Front-End Júnior**
 
 📍 Dourados – MS
 
