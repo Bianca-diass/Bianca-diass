@@ -1,6 +1,7 @@
- <div align="center">
+```markdown
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B456F,50:C77D9B,100:E8A3B8&height=200&section=header&text=BIANCA%20DIAS%20GONZAGA&fontSize=34&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=DESENVOLVEDORA%20FRONT-END%20J%C3%9ANIOR&descSize=15&descAlignY=60&descColor=FFFFFF" width="100%" alt="Bianca Dias Gonzaga - Desenvolvedora Front-End Júnior"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B456F,50:C77D9B,100:E8A3B8&height=200&section=header&text=BIANCA%20DIAS%20GONZAGA&fontSize=34&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=DESENVOLVEDORA%20FRONT-END%20J%C3%9ANIOR&descSize=15&descAlignY=60&descColor=FFFFFF" width="100%" alt="Bianca Dias Gonzaga"/>
 
 <br/>
 
@@ -51,56 +52,69 @@ Estou sempre buscando aprender novas ferramentas, aprimorar minhas habilidades e
 </div>
 
 ---
-## **🚀 PROJETOS**
 
-### **⚖️ Sistema de Apoio Jurídico Digital**
+## 🚀 PROJETOS
 
-Aplicação web para gerenciamento de clientes, processos jurídicos, documentos e compromissos.
+### ⚖️ Sistema de Apoio Jurídico Digital
 
-**Tecnologias:** HTML, CSS, JavaScript, React e Node.js.
+Sistema web desenvolvido como Trabalho de Conclusão de Curso, com funcionalidades para gerenciamento de clientes, processos jurídicos, documentos, agenda e comunicação entre advogados e clientes.
 
-🔗 [Visualizar projeto](https://github.com/Bianca-diass/SistemadeApoioJuridico-TCC-2026?utm_source=chatgpt.com)
+**Tecnologias:** HTML, CSS, JavaScript, Node.js, Express e Supabase.
 
-### **🌌 Projeto Interestelar**
+🔗 [Visualizar projeto](https://github.com/Bianca-diass/SistemadeApoioJuridico-TCC-2026)
 
-Projeto web com foco na criação de interfaces e desenvolvimento Front-End.
-
-**Tecnologias:** HTML, CSS e JavaScript.
-
-🔗 [Visualizar projeto](https://github.com/Bianca-diass/interestelar-site?utm_source=chatgpt.com)
-
-### **📝 Lista de Tarefas**
-
-Aplicação para organização de tarefas, com funcionalidades desenvolvidas em JavaScript.
-
-**Tecnologias:** HTML, CSS e JavaScript.
-
-🔗 [Visualizar projeto](https://github.com/Bianca-diass/ListadeTarefas-JS?utm_source=chatgpt.com)
-
-### **💪 Prime Fitness**
-
-Site fictício de uma academia, desenvolvido com foco na criação de interfaces e apresentação de serviços fitness.
-
-**Tecnologias:** HTML, CSS e JavaScript.
-
-🔗 [Visualizar projeto](https://github.com/Bianca-diass/SiteFicticio-Prime-Fitness?utm_source=chatgpt.com)
-
-### **💅 Jade Nails Designer**
-
-Site desenvolvido para apresentação de serviços de nail designer, com foco em layout, identidade visual e experiência do usuário.
-
-**Tecnologias:** HTML, CSS e JavaScript.
-
-🔗 [Visualizar projeto](https://github.com/Bianca-diass/JadeNailsDesigner-site?utm_source=chatgpt.com)
-
-### **💰 Controle de Gastos do Cartão**
-
-Aplicação para organização e acompanhamento de gastos realizados no cartão.
-
-**Tecnologias:** HTML, CSS e JavaScript.
-
-🔗 [Visualizar projeto](https://github.com/Bianca-diass/gastos_do_cartao?utm_source=chatgpt.com)
 ---
+
+### 🌌 Projeto Interestelar
+
+Projeto web inspirado no filme Interestelar, com interface temática e sistema de autenticação integrado ao Supabase.
+
+**Tecnologias:** HTML, CSS, JavaScript e Supabase.
+
+🔗 [Visualizar projeto](https://github.com/Bianca-diass/interestelar-site)
+
+---
+
+### 📝 Lista de Tarefas
+
+Aplicação web para organização e gerenciamento de tarefas, desenvolvida para praticar lógica de programação e manipulação de elementos com JavaScript.
+
+**Tecnologias:** HTML, CSS e JavaScript.
+
+🔗 [Visualizar projeto](https://github.com/Bianca-diass/ListadeTarefas-JS)
+
+---
+
+### 💪 Prime Fitness
+
+Site fictício de academia, desenvolvido com foco em interfaces modernas, design responsivo, animações e apresentação de planos e serviços.
+
+**Tecnologias:** HTML, CSS e JavaScript.
+
+🔗 [Visualizar projeto](https://github.com/Bianca-diass/SiteFicticio-Prime-Fitness)
+
+---
+
+### 💅 Jade Nails Designer
+
+Site para apresentação de serviços de Nail Designer, com galeria de unhas, tabela de preços, horários de atendimento e contato pelo WhatsApp.
+
+**Tecnologias:** HTML, CSS e JavaScript.
+
+🔗 [Visualizar projeto](https://github.com/Bianca-diass/JadeNailsDesigner-site)
+
+---
+
+### 💰 Controle de Gastos do Cartão
+
+Aplicação web para registrar e organizar despesas do cartão de crédito por meio de mensagens SMS, com cálculo automático de gastos, consulta mensal e geração de extratos em PDF.
+
+**Tecnologias:** HTML, CSS, JavaScript e LocalStorage.
+
+🔗 [Visualizar projeto](https://github.com/Bianca-diass/gastos_do_cartao)
+
+---
+
 ## 🎯 OBJETIVOS PROFISSIONAIS
 
 - Aprimorar habilidades em HTML, CSS, JavaScript e React.
@@ -135,17 +149,29 @@ Aplicação para organização e acompanhamento de gastos realizados no cartão.
 
 <div align="center">
 
+### 💗 Vamos conversar?
+
+Estou aberta a oportunidades profissionais, novos projetos e conexões na área de tecnologia!
+
+<br/>
+
 <a href="mailto:biancadiasgonzaga01@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-C77D9B?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/✉%20EMAIL-C77D9B?style=for-the-badge&logo=gmail&logoColor=white" height="42" />
 </a>
 
 <a href="https://www.linkedin.com/in/bianca-dias-gonzaga-27575b3b6/">
-  <img src="https://img.shields.io/badge/LINKEDIN-C77D9B?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LINKEDIN-9B638E?style=for-the-badge&logo=linkedin&logoColor=white" height="42" />
 </a>
 
 <a href="https://github.com/Bianca-diass">
-  <img src="https://img.shields.io/badge/GITHUB-C77D9B?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GITHUB-6B456F?style=for-the-badge&logo=github&logoColor=white" height="42" />
 </a>
+
+<br/><br/>
+
+**Desenvolvedora Front-End Júnior | Engenharia de Software**
+
+📍 Dourados – MS
 
 </div>
 
@@ -154,3 +180,4 @@ Aplicação para organização e acompanhamento de gastos realizados no cartão.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B456F,100:E8A3B8&height=100&section=footer" width="100%"/>
 
 </div>
+```
