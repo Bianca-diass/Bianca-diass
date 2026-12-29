@@ -57,9 +57,9 @@ Estou sempre buscando aprender novas ferramentas, aprimorar minhas habilidades e
 
 ### ⚖️ Sistema de Apoio Jurídico Digital
 
-Sistema web desenvolvido como Trabalho de Conclusão de Curso, com funcionalidades para gerenciamento de clientes, processos jurídicos, documentos, agenda e comunicação entre advogados e clientes.
+Aplicação web desenvolvida como Trabalho de Conclusão de Curso para gerenciamento de clientes, processos jurídicos, documentos e compromissos.
 
-**Tecnologias:** HTML, CSS, JavaScript, Node.js, Express e Supabase.
+**Tecnologias:** HTML, CSS, JavaScript, React e Node.js.
 
 🔗 [Visualizar projeto](https://github.com/Bianca-diass/SistemadeApoioJuridico-TCC-2026)
 
@@ -67,7 +67,7 @@ Sistema web desenvolvido como Trabalho de Conclusão de Curso, com funcionalidad
 
 ### 🌌 Projeto Interestelar
 
-Projeto web inspirado no filme Interestelar, com interface temática e sistema de autenticação integrado ao Supabase.
+Projeto web inspirado no filme Interestelar, com foco na criação de interfaces e desenvolvimento Front-End.
 
 **Tecnologias:** HTML, CSS, JavaScript e Supabase.
 
@@ -77,7 +77,7 @@ Projeto web inspirado no filme Interestelar, com interface temática e sistema d
 
 ### 📝 Lista de Tarefas
 
-Aplicação web para organização e gerenciamento de tarefas, desenvolvida para praticar lógica de programação e manipulação de elementos com JavaScript.
+Aplicação web para organização e gerenciamento de tarefas, com funcionalidades desenvolvidas em JavaScript.
 
 **Tecnologias:** HTML, CSS e JavaScript.
 
@@ -87,7 +87,7 @@ Aplicação web para organização e gerenciamento de tarefas, desenvolvida para
 
 ### 💪 Prime Fitness
 
-Site fictício de academia, desenvolvido com foco em interfaces modernas, design responsivo, animações e apresentação de planos e serviços.
+Site fictício de academia, desenvolvido com foco em interfaces modernas, design responsivo, animações e apresentação de serviços fitness.
 
 **Tecnologias:** HTML, CSS e JavaScript.
 
@@ -97,7 +97,7 @@ Site fictício de academia, desenvolvido com foco em interfaces modernas, design
 
 ### 💅 Jade Nails Designer
 
-Site para apresentação de serviços de Nail Designer, com galeria de unhas, tabela de preços, horários de atendimento e contato pelo WhatsApp.
+Site desenvolvido para apresentação de serviços de Nail Designer, com foco em identidade visual, galeria de trabalhos, preços e experiência do usuário.
 
 **Tecnologias:** HTML, CSS e JavaScript.
 
@@ -107,7 +107,7 @@ Site para apresentação de serviços de Nail Designer, com galeria de unhas, ta
 
 ### 💰 Controle de Gastos do Cartão
 
-Aplicação web para registrar e organizar despesas do cartão de crédito, com consulta mensal e geração de extratos em PDF.
+Aplicação web para organização e acompanhamento de gastos realizados no cartão, facilitando o controle das despesas.
 
 **Tecnologias:** HTML, CSS e JavaScript.
 
@@ -117,7 +117,7 @@ Aplicação web para registrar e organizar despesas do cartão de crédito, com 
 
 ## 🎯 OBJETIVOS PROFISSIONAIS
 
-- Aprimorar habilidades em HTML, CSS, JavaScript e React.
+- Aprimorar conhecimentos em HTML, CSS, JavaScript e React.
 - Criar interfaces modernas, funcionais e responsivas.
 - Desenvolver aplicações e projetos para a Web.
 - Explorar novas tecnologias e Inteligência Artificial Generativa.
@@ -153,23 +153,25 @@ Aplicação web para registrar e organizar despesas do cartão de crédito, com 
 
 Estou aberta a oportunidades profissionais, novos projetos e conexões na área de tecnologia!
 
-<br/>
+<br/><br/>
 
 <a href="mailto:biancadiasgonzaga01@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-C77D9B?style=for-the-badge&logo=gmail&logoColor=white" height="55"/>
+  <img src="https://img.shields.io/badge/EMAIL-C77D9B?style=for-the-badge&logo=gmail&logoColor=white" height="55" />
 </a>
 &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/bianca-dias-gonzaga-27575b3b6/">
-  <img src="https://img.shields.io/badge/LINKEDIN-9B638E?style=for-the-badge&logo=linkedin&logoColor=white" height="55"/>
+  <img src="https://img.shields.io/badge/LINKEDIN-9B638E?style=for-the-badge&logo=linkedin&logoColor=white" height="55" />
 </a>
 &nbsp;&nbsp;
 <a href="https://github.com/Bianca-diass">
-  <img src="https://img.shields.io/badge/GITHUB-6B456F?style=for-the-badge&logo=github&logoColor=white" height="55"/>
+  <img src="https://img.shields.io/badge/GITHUB-6B456F?style=for-the-badge&logo=github&logoColor=white" height="55" />
 </a>
 
-<br/><br/>
+<br/><br/><br/>
 
-**Bianca Dias Gonzaga | Desenvolvedora Front-End Júnior**
+**Bianca Dias Gonzaga**
+
+Desenvolvedora Front-End Júnior
 
 📍 Dourados – MS
 
