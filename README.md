@@ -107,9 +107,9 @@ Site para apresentação de serviços de Nail Designer, com galeria de unhas, ta
 
 ### 💰 Controle de Gastos do Cartão
 
-Aplicação web para registrar e organizar despesas do cartão de crédito por meio de mensagens SMS, com cálculo automático de gastos, consulta mensal e geração de extratos em PDF.
+Aplicação web para registrar e organizar despesas do cartão de crédito, com consulta mensal e geração de extratos em PDF.
 
-**Tecnologias:** HTML, CSS, JavaScript e LocalStorage.
+**Tecnologias:** HTML, CSS e JavaScript.
 
 🔗 [Visualizar projeto](https://github.com/Bianca-diass/gastos_do_cartao)
 
@@ -143,9 +143,6 @@ Aplicação web para registrar e organizar despesas do cartão de crédito por m
 
 </div>
 
----
-
-```html
 ---
 
 ## 📬 CONTATO
