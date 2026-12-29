@@ -1,5 +1,4 @@
-```markdown
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B456F,50:C77D9B,100:E8A3B8&height=200&section=header&text=BIANCA%20DIAS%20GONZAGA&fontSize=34&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=DESENVOLVEDORA%20FRONT-END%20J%C3%9ANIOR&descSize=15&descAlignY=60&descColor=FFFFFF" width="100%" alt="Bianca Dias Gonzaga"/>
 
@@ -156,15 +155,15 @@ Estou aberta a oportunidades profissionais, novos projetos e conexões na área 
 <br/><br/>
 
 <a href="mailto:biancadiasgonzaga01@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-C77D9B?style=for-the-badge&logo=gmail&logoColor=white" height="55" />
+<img src="https://img.shields.io/badge/EMAIL-C77D9B?style=for-the-badge&logo=gmail&logoColor=white" height="55" />
 </a>
 &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/bianca-dias-gonzaga-27575b3b6/">
-  <img src="https://img.shields.io/badge/LINKEDIN-9B638E?style=for-the-badge&logo=linkedin&logoColor=white" height="55" />
+<img src="https://img.shields.io/badge/LINKEDIN-9B638E?style=for-the-badge&logo=linkedin&logoColor=white" height="55" />
 </a>
 &nbsp;&nbsp;
 <a href="https://github.com/Bianca-diass">
-  <img src="https://img.shields.io/badge/GITHUB-6B456F?style=for-the-badge&logo=github&logoColor=white" height="55" />
+<img src="https://img.shields.io/badge/GITHUB-6B456F?style=for-the-badge&logo=github&logoColor=white" height="55" />
 </a>
 
 <br/><br/><br/>
@@ -182,4 +181,3 @@ Desenvolvedora Front-End Júnior
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B456F,100:E8A3B8&height=100&section=footer" width="100%"/>
 
 </div>
-```
