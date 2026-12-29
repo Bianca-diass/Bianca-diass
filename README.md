@@ -36,10 +36,7 @@ interesses:
   - Aprendizado contínuo
 ```
 
-Sou formada em **Engenharia de Software**, com foco em Desenvolvimento Web e Front-End. Gosto de transformar ideias em projetos digitais, criar interfaces e desenvolver soluções utilizando tecnologia.
-
-Estou sempre buscando aprender novas ferramentas, aprimorar minhas habilidades e evoluir profissionalmente na área de desenvolvimento.
-
+Sou formada em **Engenharia de Software** e tenho interesse no desenvolvimento de aplicações web, com foco em Front-End. Busco aplicar meus conhecimentos na criação de interfaces modernas, funcionais e responsivas, além de explorar novas tecnologias e aprimorar minhas habilidades na área de desenvolvimento.
 ---
 
 ## 🩷 TECNOLOGIAS
