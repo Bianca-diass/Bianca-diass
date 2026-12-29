@@ -51,28 +51,32 @@ Estou sempre buscando aprender novas ferramentas, aprimorar minhas habilidades e
 </div>
 
 ---
-
 ## 🚀 PROJETOS
 
-<div align="center">
+### ⚖️ Sistema de Apoio Jurídico Digital
+Aplicação web para gerenciamento de clientes, processos jurídicos, documentos e compromissos.
 
-<a href="https://github.com/Bianca-diass/interestelar-site">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Bianca-diass&repo=interestelar-site&theme=omni&border_color=C77D9B" />
-</a>
+**Tecnologias:** HTML, CSS, JavaScript, React e Node.js.
 
-<a href="https://github.com/Bianca-diass/SistemadeApoioJuridico-TCC-2026">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Bianca-diass&repo=SistemadeApoioJuridico-TCC-2026&theme=omni&border_color=C77D9B" />
-</a>
+🔗 [Visualizar projeto](https://github.com/Bianca-diass/SistemadeApoioJuridico-TCC-2026)
 
-<a href="https://github.com/Bianca-diass/AplicativoDeAbastecimento">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Bianca-diass&repo=AplicativoDeAbastecimento&theme=omni&border_color=C77D9B" />
-</a>
+---
 
-<a href="https://github.com/Bianca-diass/ListadeTarefas-JS">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Bianca-diass&repo=ListadeTarefas-JS&theme=omni&border_color=C77D9B" />
-</a>
+### 🌌 Projeto Interestelar
+Projeto web com foco na criação de interfaces e desenvolvimento Front-End.
 
-</div>
+**Tecnologias:** HTML, CSS e JavaScript.
+
+🔗 [Visualizar projeto](https://github.com/Bianca-diass/interestelar-site)
+
+---
+
+### 📝 Lista de Tarefas
+Aplicação para organização de tarefas, com funcionalidades desenvolvidas em JavaScript.
+
+**Tecnologias:** HTML, CSS e JavaScript.
+
+🔗 [Visualizar projeto](https://github.com/Bianca-diass/ListadeTarefas-JS)
 
 ---
 
