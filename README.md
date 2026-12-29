@@ -92,19 +92,20 @@ Aplicação para organização de tarefas, com funcionalidades desenvolvidas em 
 
 ---
 
-## 📈 DESEMPENHO NO GITHUB
+
+## 📊 ESTATÍSTICAS DO GITHUB
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Bianca-diass&show_icons=true&hide_border=true&bg_color=1F1724&title_color=E8A3B8&icon_color=C77D9B&text_color=FFFFFF&rank_icon=github&include_all_commits=true&count_private=true" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Bianca-diass&show_icons=true&hide_border=true&bg_color=1F1724&title_color=E8A3B8&icon_color=C77D9B&text_color=FFFFFF&rank_icon=github&include_all_commits=true&count_private=true&locale=pt-br" />
 
 <br/>
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bianca-diass&layout=compact&hide_border=true&bg_color=1F1724&title_color=E8A3B8&text_color=FFFFFF&langs_count=8" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bianca-diass&layout=compact&hide_border=true&bg_color=1F1724&title_color=E8A3B8&text_color=FFFFFF&langs_count=8&locale=pt-br" />
 
 <br/>
 
-<img width="100%" src="https://streak-stats.demolab.com?user=Bianca-diass&hide_border=true&background=1F1724&ring=E8A3B8&fire=C77D9B&currStreakLabel=FFFFFF&sideLabels=E8A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=BDA8B8" />
+<img width="100%" src="https://streak-stats.demolab.com?user=Bianca-diass&hide_border=true&background=1F1724&ring=E8A3B8&fire=C77D9B&currStreakLabel=FFFFFF&sideLabels=E8A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=BDA8B8&locale=pt_BR" />
 
 </div>
 
