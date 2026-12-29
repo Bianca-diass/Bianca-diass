@@ -92,15 +92,19 @@ Aplicação para organização de tarefas, com funcionalidades desenvolvidas em 
 
 ---
 
-## 📊 GITHUB STATUS
+## 📈 DESEMPENHO NO GITHUB
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Bianca-diass&show_icons=true&theme=omni&include_all_commits=true&count_private=true&border_color=C77D9B"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Bianca-diass&show_icons=true&hide_border=true&bg_color=1F1724&title_color=E8A3B8&icon_color=C77D9B&text_color=FFFFFF&rank_icon=github&include_all_commits=true&count_private=true" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bianca-diass&layout=compact&langs_count=8&theme=omni&border_color=C77D9B"/>
+<br/>
 
-<img src="https://streak-stats.demolab.com?user=Bianca-diass&theme=omni&border=C77D9B" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bianca-diass&layout=compact&hide_border=true&bg_color=1F1724&title_color=E8A3B8&text_color=FFFFFF&langs_count=8" />
+
+<br/>
+
+<img width="100%" src="https://streak-stats.demolab.com?user=Bianca-diass&hide_border=true&background=1F1724&ring=E8A3B8&fire=C77D9B&currStreakLabel=FFFFFF&sideLabels=E8A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=BDA8B8" />
 
 </div>
 
