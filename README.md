@@ -17,7 +17,7 @@
 
 ---
 
-## 🎀 SOBRE MIM
+## SOBRE MIM
 
 ```yaml
 name: Bianca Dias Gonzaga
